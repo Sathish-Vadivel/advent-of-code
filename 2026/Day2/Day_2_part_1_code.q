@@ -1,0 +1,2 @@
+function:{input: raze read0 `:Day_2_input.txt; pattern:"roygbv"; program:raze (count input) # enlist pattern; table::([]sno:0+til (count program);color:program); {proList::first exec sno from table where color = x; delete from `table where sno <= proList}'[input];:proList};
+function[]

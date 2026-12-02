@@ -1,0 +1,2 @@
+function:{input: raze read0 `:Day_2_input.txt; pattern:"roygbv"; program:raze (count input) # enlist pattern; table::([]sno:0+til (count program);color:program); dict:(("r";"o";"y";"g";"b";"v")!6 1 2 3 4 5); oppDict:(6 1 2 3 4 5!("r";"o";"y";"g";"b";"v")); uInput:oppDict[desc dict[input]]; {proList::first exec sno from table where color = x; delete from `table where sno <= proList}'[uInput]; :proList+6};
+function[]
