@@ -1,0 +1,2 @@
+function:{input:read0 `:Day_8_input.txt; Seed:last trim ":" vs first input; start:"J"$last trim ":" vs last 2#input; length:"J"$last trim ":" vs last input; i:1; while[(count Seed)<=start;Seed:Seed,reverse i#((i-1)_Seed);if[(count Seed)>start;output:length#(start-1)_Seed];i:i+1]; :output};
+function[]
